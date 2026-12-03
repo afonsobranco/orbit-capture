@@ -1,4 +1,4 @@
-const CACHE = 'orbit-v2';
+const CACHE = 'orbit-v3';
 const CORE  = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', e =>

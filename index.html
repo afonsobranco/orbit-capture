@@ -92,6 +92,13 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(
 .res-badge{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;color:var(--text-mid);padding:4px 10px;border:1px solid var(--glass-b);border-radius:100px;background:var(--glass);display:none;}
 
 .icon-btn{width:30px;height:30px;border-radius:50%;border:1px solid var(--glass-b);background:var(--glass);color:var(--text-mid);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s;font-family:var(--font-mono);font-size:13px;font-weight:600;line-height:1;flex-shrink:0;}
+.hub-btn{height:36px;min-width:36px;padding:0 13px 0 11px;border-radius:100px;border:1px solid var(--glass-b);background:var(--glass);color:var(--text-mid);display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;font-family:var(--font-mono);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;line-height:1;white-space:nowrap;flex-shrink:0;transition:all .2s;}
+.hub-btn:hover{background:var(--glass-b);color:var(--text);border-color:var(--glass-b2);}
+.hub-btn:active{transform:scale(.96);}
+.hub-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px;}
+.hub-btn svg{width:15px;height:15px;flex-shrink:0;pointer-events:none;}
+@media(max-width:640px){.hub-btn{padding:0;width:36px;}.hub-btn span{display:none;}}
+@media(max-width:480px){.hdr{gap:8px;}.logo{gap:8px;}.logo-title{font-size:11px;letter-spacing:.1em;}.logo-sub{letter-spacing:.12em;}.status-chip{display:none!important;}}
 .icon-btn:hover{background:var(--glass-b);color:var(--text);border-color:var(--glass-b2);}
 .icon-btn:active{transform:scale(.92);}
 .icon-btn svg{pointer-events:none;}
@@ -270,6 +277,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(
 
   <!-- HEADER -->
   <header class="hdr">
+    <a class="hub-btn" href="https://afonsobranco.github.io/" aria-label="All tools" title="All tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>All tools</span></a>
     <div class="logo">
       <div class="logo-orbit"></div>
       <div class="logo-name">
